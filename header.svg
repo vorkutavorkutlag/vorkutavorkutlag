@@ -1,17 +1,18 @@
-<svg fill="none" viewBox="0 0 600 80" width="600" height="80" xmlns="http://w3.org">
-  <foreignObject width="100%" height="100%">
-    <div xmlns="http://w3.org">
-      <style>
-        h1 {
-          font-family: Georgia, 'Times New Roman', serif;
-          font-style: italic;
-          font-size: 36px;
-          font-weight: 700;
-          color: #FF5722; /* vibrant orange-red */
-          margin: 0;
-        }
-      </style>
-      <h1>Royal Salutations from Roman/Vorkuta</h1>
-    </div>
-  </foreignObject>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 80" width="600" height="80">
+  <defs>
+    <linearGradient id="fireGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E53935" />
+      <stop offset="100%" stop-color="#FF9800" />
+    </linearGradient>
+  </defs>
+  <text
+    x="0"
+    y="52"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="40"
+    font-weight="bold"
+    font-style="italic"
+    fill="url(#fireGradient)">
+    Royal Salutations from Roman/Vorkuta
+  </text>
 </svg>
