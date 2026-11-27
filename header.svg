@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 80" width="717" height="80">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 80" width="600" height="80">
   <defs>
     <linearGradient id="fireGradient" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#E53935" />
@@ -13,6 +13,6 @@
     font-weight="bold"
     font-style="italic"
     fill="url(#fireGradient)">
-    Royal Salutations from Roman/Vorkuta
+    Salutations from Roman/Vorkuta
   </text>
 </svg>
